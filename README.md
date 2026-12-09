@@ -1,5 +1,12 @@
 # WebApp for Online Exam
 
+> **This is the earlier Google Sheets version. It is no longer developed.**
+> The current version is **Exam Wizard**: [quiz.abnjworks.com](https://quiz.abnjworks.com) (code: [rogz/online-exam-platform](https://github.com/rogz/online-exam-platform)).
+> Exam Wizard has its own database and server, so it needs no Google Sheets, Apps Script or GitHub Pages. It adds student accounts and
+> classes, teaching teams, printed-paper exams with key-in, a grade sheet, Safe Exam Browser and much more.
+> To bring your questions over, see *Bringing questions over from the Google Sheets version* in the Exam Wizard README.
+> The description below is kept for reference.
+
 A free online exam system that needs **no database and no paid server**:
 
 - **Google Sheets** holds the question bank, exams, and results.
